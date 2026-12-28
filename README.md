@@ -58,6 +58,13 @@ flowchart LR
 - Configured and tested Group Policy restrictions.
 - Simulated employee account lockouts and administrative recovery.
 
+
+### Active Directory Organizational Units
+
+Created organizational units for HR, IT, Sales, and Workstations to organize domain users and computers.
+
+![Active Directory Organizational Units](screenshots/active-directory/organizational-units.png)
+
 ## Help Desk Troubleshooting Simulations
 
 | Scenario | Skills Demonstrated |
