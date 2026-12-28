@@ -1,2 +1,53 @@
-# enterprise-it-helpdesk-lab
-Active Directory  and IT Help Desk Simulation using Windows Server 2025, Windows 11, and VirtualBox
+# Enterprise IT & Active Directory Help Desk Lab
+
+## Project Overview
+
+This project simulates a small enterprise IT environment using Windows Server 2025, Windows 11 Enterprise, and Oracle VirtualBox.
+
+The goal is to develop hands-on experience in Active Directory administration, IT support, networking, security permissions, Group Policy, and troubleshooting.
+
+## Technologies Used
+
+- Windows Server 2025
+- Windows 11 Enterprise
+- Oracle VirtualBox
+- Active Directory Domain Services (AD DS)
+- Windows DNS Server
+- Group Policy Management
+- PowerShell
+- NTFS and SMB file sharing
+
+## Lab Environment
+
+| Machine | Role | IP Address |
+|---|---|---|
+| DC01 | Domain Controller, DNS Server, File Sharing | 192.168.50.10 |
+| CLIENT01 | Windows 11 Domain-Joined Workstation | 192.168.50.20 |
+
+**Domain:** `nexus.test`  
+**Virtual Network:** `nexus-lab` (Internal Network)
+
+## Implemented Features
+
+- Installed and configured Windows Server 2025 as a domain controller.
+- Created organizational units for HR, IT, Sales, and Workstations.
+- Provisioned and managed Active Directory user accounts.
+- Created security groups and configured NTFS and network share permissions.
+- Joined a Windows 11 workstation to the domain.
+- Configured and tested Group Policy restrictions.
+- Simulated employee account lockouts and administrative recovery.
+
+## Help Desk Troubleshooting Simulations
+
+| Scenario | Skills Demonstrated |
+|---|---|
+| User provisioning | Account creation and password management |
+| Employee offboarding | Account disabling and verification |
+| Shared folder access | NTFS, SMB, security groups |
+| Unauthorized access | Least privilege and access control |
+| Account lockout | Fine-grained password policies, PowerShell |
+| Group Policy verification | GPO application and `gpresult` |
+
+## Project Status
+
+This is an ongoing hands-on lab. Additional troubleshooting scenarios, screenshots, technical documentation, and PowerShell scripts will be added as the environment develops. 
