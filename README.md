@@ -27,6 +27,27 @@ The goal is to develop hands-on experience in Active Directory administration, I
 **Domain:** `nexus.test`  
 **Virtual Network:** `nexus-lab` (Internal Network)
 
+
+
+## Network Architecture
+
+```mermaid
+flowchart LR
+    subgraph LAB["VirtualBox Internal Network: nexus-lab"]
+        direction LR
+        DC["DC01<br/>Windows Server 2025<br/>192.168.50.10<br/>AD DS | DNS | SMB"]
+        CLIENT["CLIENT01<br/>Windows 11 Enterprise<br/>192.168.50.20<br/>Domain Joined"]
+        CLIENT <-->|"DNS, LDAP, Kerberos, SMB"| DC
+    end
+```
+
+**Active Directory Domain:** `nexus.test`  
+**Subnet:** `192.168.50.0/24`
+
+
+
+
+
 ## Implemented Features
 
 - Installed and configured Windows Server 2025 as a domain controller.
