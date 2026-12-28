@@ -45,9 +45,6 @@ flowchart LR
 **Subnet:** `192.168.50.0/24`
 
 
-
-
-
 ## Implemented Features
 
 - Installed and configured Windows Server 2025 as a domain controller.
@@ -64,6 +61,21 @@ flowchart LR
 Created organizational units for HR, IT, Sales, and Workstations to organize domain users and computers.
 
 ![Active Directory Organizational Units](screenshots/active-directory/organizational-units.png)
+
+
+### Group Policy Configuration
+
+Created a Group Policy Object linked to the Sales OU to restrict desktop background changes.
+
+Verified the policy applied to Jessica Brown (Sales) but not Sarah Johnson (HR), demonstrating organizational-unit-based policy targeting.
+
+**Group Policy linked to Sales OU**
+
+![Sales GPO](screenshots/group-policy/sales-gpo.png)
+
+**Policy verification on CLIENT01**
+
+![Applied Group Policy](screenshots/group-policy/sales-gpo-result.png)
 
 ## Help Desk Troubleshooting Simulations
 

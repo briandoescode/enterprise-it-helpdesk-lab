@@ -47,6 +47,16 @@ I then repeated the verification command.
 
 The account lockout was successfully cleared in Active Directory.
 
+## Troubleshooting Evidence
+
+### Account Locked
+
+![Account Lockout](../screenshots/account-lockout/account-locked.png)
+
+### Account Unlocked
+
+![Account Unlocked](../screenshots/account-lockout/account-unlocked.png)
+
 ## Skills Demonstrated
 
 - Active Directory account management
