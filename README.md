@@ -48,6 +48,12 @@ The goal is to develop hands-on experience in Active Directory administration, I
 | Account lockout | Fine-grained password policies, PowerShell |
 | Group Policy verification | GPO application and `gpresult` |
 
+
+### Detailed Troubleshooting Reports
+
+- [Ticket #006 — Account Lockout and Recovery](helpdesk-tickets/006-account-lockout.md)
+
+
 ## Project Status
 
 This is an ongoing hands-on lab. Additional troubleshooting scenarios, screenshots, technical documentation, and PowerShell scripts will be added as the environment develops. 
