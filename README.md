@@ -92,6 +92,7 @@ Verified the policy applied to Jessica Brown (Sales) but not Sarah Johnson (HR),
 ### Detailed Troubleshooting Reports
 
 - [Ticket #006 — Account Lockout and Recovery](helpdesk-tickets/006-account-lockout.md)
+- [Ticket #007 — DNS Resolution Failure](helpdesk-tickets/007-dns-resolution-failure.md)
 
 
 ## Project Status
