@@ -95,6 +95,11 @@ Verified the policy applied to Jessica Brown (Sales) but not Sarah Johnson (HR),
 - [Ticket #007 — DNS Resolution Failure](helpdesk-tickets/007-dns-resolution-failure.md)
 
 
+### Infrastructure Configuration
+
+- [DHCP Server Configuration and Reservation](documentation/dhcp-server-configuration.md)
+
+
 ## Project Status
 
 This is an ongoing hands-on lab. Additional troubleshooting scenarios, screenshots, technical documentation, and PowerShell scripts will be added as the environment develops. 
