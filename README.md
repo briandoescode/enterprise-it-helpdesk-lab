@@ -99,6 +99,43 @@ Verified the policy applied to Jessica Brown (Sales) but not Sarah Johnson (HR),
 
 - [DHCP Server Configuration and Reservation](documentation/dhcp-server-configuration.md)
 
+### Active Directory User Provisioning Automation
+
+Developed a PowerShell script to automate employee account
+creation from a CSV file.
+
+The script generates usernames, validates target Organizational
+Units, checks for existing accounts, and creates new users in
+a disabled state.
+
+Successfully tested duplicate-account detection by running
+the script multiple times.
+
+**Source Code:**
+[PowerShell User Provisioning Script](scripts/create-ad-users.ps1)
+
+**Sample Data:**
+[Employee CSV](scripts/employees-example.csv)
+
+
+### Automated Security Group Assignment
+
+Developed a PowerShell script to assign employees to
+department-specific Active Directory security groups.
+
+The script reads CSV employee data, maps departments to
+security groups, verifies existing memberships, and
+supports dry-run testing using `-WhatIf`.
+
+Verified correct memberships for HR, IT, and Sales,
+and tested repeated execution without duplicate changes.
+
+**Source Code:** [assign-ad-groups.ps1](scripts/assign-ad-groups.ps1)
+
+**Verification Screenshot:**
+
+![Group Membership Verification](screenshots/powershell-automation/group-membership-verification.png)
+
 
 ## Project Status
 
